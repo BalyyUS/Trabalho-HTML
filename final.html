@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>obrigado</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <p>Obrigado pela carinhosa nota!</p>
+
+    <h2> nos diga o que você achou</h2>
+
+    <input type="text" id="caixa" placeholder="Digite algo aqui">
+
+    <script>
+        const caixa = document.getElementById("caixa");
+
+        caixa.addEventListener ("keydown", function (event){
+            if (event.key ==="Enter"){
+            alert("obrigado!");
+            }
+        });
+    </script>
+
+
+
+    <style>
+        
+        body {
+            display: flex;
+            flex-direction: column;   
+            justify-content: center; 
+            align-items: center;      
+            height: 100vh;            
+            margin: 0;
+            background-image: url(src/robert.jpg);
+            background-repeat: no-repeat;
+            background-size:cover;
+        }
+        .img{
+        display: flex;
+        height: 400px;
+        width: 400px;
+        margin-right: 50%; 
+        margin-top: 100px;
+        gap: 1px;        
+    }
+        </style>
+        <img class="img" src="src/simplicidade.jpg" alt="opa">
+
+           <input type="button" value="incio" onclick="window.open('index.html', '_self')"> 
+
+    
+</body>
+</html>
